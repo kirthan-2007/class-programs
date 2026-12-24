@@ -1,0 +1,25 @@
+<svg width="800" height="140" viewBox="0 0 800 140" xmlns="http://w3.org">
+  <rect width="800" height="140" rx="10" fill="#0d1117" stroke="#00ff41" stroke-width="2"/>
+  
+  <!-- Matrix Falling Binary Columns -->
+  <g font-family="monospace" font-size="14" fill="#00ff41" opacity="0.25">
+    <text x="30" y="0">10110010<animate attributeName="y" from="-20" to="160" dur="3.2s" repeatCount="indefinite"/></text>
+    <text x="120" y="0">01001101<animate attributeName="y" from="-40" to="160" dur="2.5s" repeatCount="indefinite"/></text>
+    <text x="230" y="0">11010110<animate attributeName="y" from="-10" to="160" dur="3.8s" repeatCount="indefinite"/></text>
+    <text x="350" y="0">00101110<animate attributeName="y" from="-50" to="160" dur="2.9s" repeatCount="indefinite"/></text>
+    <text x="480" y="0">10101001<animate attributeName="y" from="-30" to="160" dur="3.4s" repeatCount="indefinite"/></text>
+    <text x="610" y="0">01110010<animate attributeName="y" from="-15" to="160" dur="2.7s" repeatCount="indefinite"/></text>
+    <text x="720" y="0">11001011<animate attributeName="y" from="-45" to="160" dur="3.1s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- Glowing Main Title -->
+  <text x="400" y="65" font-family="monospace" font-size="28" font-weight="bold" fill="#00ff41" text-anchor="middle" letter-spacing="3">
+    &gt; CLASS-PROGRAMS // C MATRIX_
+    <animate attributeName="opacity" values="1;0.75;1" dur="2s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="400" y="102" font-family="monospace" font-size="14" fill="#58a6ff" text-anchor="middle" letter-spacing="1.5">
+    [ ARRAYS • LOOPS • MATRICES • POINTERS • GCC ]
+  </text>
+</svg>
