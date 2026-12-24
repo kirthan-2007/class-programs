@@ -1,10 +1,33 @@
-# Class Programs (`class-programs`)
+<div align="center">
 
-A structured collection of C programs written for coursework and lab practice, covering core syntax, control flow, loops, arrays, sorting algorithms, matrices, strings, and pointers.
+<!-- J.A.R.V.I.S. x Matrix Animated Typing HUD -->
+<img src="https://demolab.com" alt="JARVIS Matrix Typing HUD" />
+
+<!-- Stark Industries x Matrix System Badges -->
+<p>
+  <img src="https://shields.io" alt="JARVIS System" />
+  <img src="https://shields.io" alt="C Language" />
+  <img src="https://shields.io" alt="GCC Compiler" />
+  <img src="https://shields.io" alt="Arc Core Online" />
+</p>
+
+<!-- Matrix Digital Rain Wave Header -->
+<img src="https://vercel.app" width="100%" />
+
+</div>
+
+```text
+> BOOTING STARK-MATRIX DIAGNOSTICS...
+> TARGET REPOSITORY : class-programs
+> SECURITY CLEARANCE : MARK LXXXV // AUTHORIZED
+> STATUS             : ALL C MODULES OPERATIONAL
+```
+
+A structured collection of C programs engineered for coursework and lab execution—covering core syntax, control flow, loops, sorting algorithms, matrices, strings, and pointers.
 
 ---
 
-## 📁 Repository Structure
+## 🟩 Directory Matrix (`class-programs/`)
 
 ```text
 class-programs/
@@ -33,77 +56,75 @@ class-programs/
 
 ---
 
-## 📚 Program Index
+## ⚡ Module Index
 
-### 1. Basics & Decision Making (`01-basics/`)
-| File | Description | Key Concepts |
+### `01` // Basics & Decision Protocols (`01-basics/`)
+| Module | Tactical Function | Core Logic |
 | :--- | :--- | :--- |
-| `divisibility.c` | Checks if an integer is divisible by both 3 and 5. | `if-else`, logical `&&`, modulo `%` |
-| `vowel_switch.c` | Determines whether an alphabet is a vowel or consonant. | `switch`, `tolower()`, `isalpha()` |
-| `quadratic_roots.c` | Computes real, equal, or complex roots of a quadratic equation. | `<math.h>`, `sqrt()`, nested `if-else` |
+| `divisibility.c` | Verifies dual divisibility by `3` and `5`. | `if-else`, logical `&&`, modulo `%` |
+| `vowel_switch.c` | Classifies alphabetic characters as vowel or consonant. | `switch`, `tolower()`, `isalpha()` |
+| `quadratic_roots.c` | Solves real, equal, and complex quadratic roots. | `<math.h>`, `sqrt()`, nested `if-else` |
 
-### 2. Loops & Number Logic (`02-loops/`)
-| File | Description | Key Concepts |
+### `02` // Iterative Loops & Number Engines (`02-loops/`)
+| Module | Tactical Function | Core Logic |
 | :--- | :--- | :--- |
 | `fibonacci.c` | Generates the Fibonacci sequence up to $n$ terms. | `while` loop, input validation |
-| `prime_check.c` | Checks if a positive integer is a prime number. | `for` loop, $\sqrt{n}$ optimization |
-| `palindrome.c` | Reverses an integer to check if it reads the same backward. | `while` loop, digit extraction |
-| `gcd_euclidean.c` | Finds the Greatest Common Divisor (GCD) of two numbers. | Euclidean algorithm, `while` loop |
-| `patterns.c` | Prints a right-angled number triangle pattern. | Nested `for` loops |
+| `prime_check.c` | Scans positive integers for primality. | `for` loop, $\sqrt{n}$ optimization |
+| `palindrome.c` | Reverses digits to detect numeric symmetry. | `while` loop, digit extraction |
+| `gcd_euclidean.c` | Computes Greatest Common Divisor via Euclidean reduction. | Euclidean algorithm, `while` loop |
+| `patterns.c` | Renders a right-angled numeric matrix triangle. | Nested `for` loops |
 
-### 3. Searching & Sorting (`03-arrays-sorting/`)
-| File | Description | Key Concepts |
+### `03` // Search & Sort Subroutines (`03-arrays-sorting/`)
+| Module | Tactical Function | Core Logic |
 | :--- | :--- | :--- |
-| `linear_search.c` | Searches for a target element sequentially in a 1D array. | 1D arrays, linear traversal |
-| `bubble_sort.c` | Sorts an integer array in ascending order using Bubble Sort. | Adjacent swapping, nested loops |
-| `selection_sort.c` | Sorts an integer array in ascending order using Selection Sort. | Minimum index tracking, swapping |
+| `linear_search.c` | Scans a 1D array sequentially for target key. | 1D arrays, linear traversal |
+| `bubble_sort.c` | Orders integer arrays via adjacent element swaps. | Adjacent swapping, nested loops |
+| `selection_sort.c` | Orders integer arrays by tracking minimum indices. | Minimum index tracking, swapping |
 
-### 4. Matrices & Strings (`04-matrices-strings/`)
-| File | Description | Key Concepts |
+### `04` // 2D Matrices & String Buffers (`04-matrices-strings/`)
+| Module | Tactical Function | Core Logic |
 | :--- | :--- | :--- |
-| `matrix_transpose.c` | Computes and displays the transpose of a $2 \times 3$ matrix. | 2D arrays, row-column swapping |
-| `string_concat.c` | Safely concatenates two strings with buffer bounds checking. | `<string.h>`, `strlen()`, `strcat()` |
+| `matrix_transpose.c` | Transposes rows and columns of a $2 \times 3$ matrix. | 2D arrays, row-column swapping |
+| `string_concat.c` | Merges strings with strict buffer overflow protection. | `<string.h>`, `strlen()`, `strcat()` |
 
-### 5. Functions & Pointers (`05-pointers/`)
-| File | Description | Key Concepts |
+### `05` // Memory Pointers & Reference Ops (`05-pointers/`)
+| Module | Tactical Function | Core Logic |
 | :--- | :--- | :--- |
-| `swap_reference.c` | Swaps two integers using pointers and a helper function. | Call by reference, dereferencing (`*`) |
-| `pointer_arithmetic.c` | Demonstrates pointer offsets, address printing, and value updates. | Pointer scaling, `%p`, `ptrdiff_t` |
+| `swap_reference.c` | Swaps variable values directly via memory addresses. | Call by reference, dereferencing (`*`) |
+| `pointer_arithmetic.c` | Executes pointer scaling, address inspection, and updates. | Pointer offsets, `%p`, `ptrdiff_t` |
 
 ---
 
-## ⚙️ Prerequisites & Compilation
+## 🛠️ Execution Protocol (GCC Terminal)
 
-Ensure **GCC** (GNU Compiler Collection) is installed on your system:
-
+Verify **GCC** compiler availability:
 ```bash
 gcc --version
 ```
 
-### Compiling and Running a Program
-1. Clone this repository and navigate into the project folder:
-   ```bash
-   git clone https://github.com<your-username>/class-programs.git
-   cd class-programs/01-basics
-   ```
-2. Compile the source file using `gcc`:
-   ```bash
-   gcc divisibility.c -o divisibility
-   ```
-   *(Note: For programs using `<math.h>` such as `quadratic_roots.c`, link the math library with `-lm`:)*
-   ```bash
-   gcc quadratic_roots.c -o quadratic_roots -lm
-   ```
-3. Run the compiled executable:
-   ```bash
-   ./divisibility
-   ```
+### Compile & Deploy
+```bash
+# 1. Enter target module directory
+cd 01-basics
 
----
+# 2. Compile source code
+gcc divisibility.c -o divisibility
 
-## 🛠️ Environment Setup (Ubuntu / WSL)
-If you are compiling on Ubuntu or Windows Subsystem for Linux (WSL) and encounter missing standard headers (e.g., `stdio.h`), install the essential build tools:
+# (For <math.h> modules, link the math library with -lm)
+gcc quadratic_roots.c -o quadratic_roots -lm
 
+# 3. Execute binary
+./divisibility
+```
+
+### Ubuntu / WSL Build Tools Setup
 ```bash
 sudo apt update && sudo apt install build-essential
 ```
+
+---
+
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+  <sub>🟢 <b>MATRIX GRID ACTIVE</b> • 🔵 <b>ARC REACTOR STABLE</b> • ⭐ Star this repository if these modules helped you!</sub>
+</div>
