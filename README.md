@@ -11,7 +11,7 @@
   <img src="https://shields.io" alt="Arc Core Online" />
 </p>
 
-<!-- Matrix Digital Rain Wave Header -->
+<!-- Animated Matrix Digital Wave Header -->
 <img src="https://vercel.app" width="100%" />
 
 </div>
