@@ -12,7 +12,7 @@
 </p>
 
 <!-- Animated Matrix Digital Wave Header -->
-<img src="https://vercel.app" width="100%" />
+<img src="https://vercel.app" width="100%" alt="Matrix Wave Header" />
 
 </div>
 
@@ -125,6 +125,6 @@ sudo apt update && sudo apt install build-essential
 ---
 
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img src="https://vercel.app" width="100%" alt="Matrix Wave Footer" />
   <sub>🟢 <b>MATRIX GRID ACTIVE</b> • 🔵 <b>ARC REACTOR STABLE</b> • ⭐ Star this repository if these modules helped you!</sub>
 </div>
